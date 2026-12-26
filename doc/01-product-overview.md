@@ -1,12 +1,9 @@
 # NADI
 ## 01. Product Requirements Document (PRD)
 
-Versi: 0.1
-Status: Draft  
-Codename: NADI  
-Kategori: IT Asset Management & Infrastructure Monitoring  
-Model Produk: SaaS dan Self-Hosted  
-Target Platform: Web Application
+**Versi:** 0.1
+**Status:** Draft  
+**Kategori:** IT Asset Management & Infrastructure Monitoring 
 
 ---
 
